@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "tickets": {
+      "type": "http",
+      "url": "https://example.invalid/mcp",
+      "note": "Przykład: MCP to konfiguracja połączenia, nie dane. Podmień na realny serwer (np. Jira/Notion)."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+CustomerId,Name,Email,Language,OptOut
+1,Acme Sp. z o.o.,ap@acme.example,pl,0
+2,Globex Ltd,finance@globex.example,en,0
+3,Initech,ar@initech.example,en,1
+4,Umbrella GmbH,buchhaltung@umbrella.example,de,0
